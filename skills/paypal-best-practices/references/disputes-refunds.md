@@ -10,7 +10,7 @@ description: PayPal disputes, chargebacks, refunds, evidence submission, dispute
 
 ## Refunds
 
-Proactively issue refunds via `POST /v2/payments/captures/{id}/refund` to prevent escalation. Add shipment tracking via `POST /v2/shipping/trackers` to strengthen dispute evidence. Always review a dispute via `GET /v1/customer/disputes/{id}` before accepting a claim — check `dispute_life_cycle_stage` and respond before `seller_response_due_date`. Never automatically accept a dispute claim without review.
+Proactively issue refunds via `POST /v2/payments/captures/{id}/refund` to prevent escalation. Add shipment tracking via `POST /v1/shipping/trackers` to strengthen dispute evidence. Always review a dispute via `GET /v1/customer/disputes/{id}` before accepting a claim — check `dispute_life_cycle_stage` and respond before `seller_response_due_date`. Never automatically accept a dispute claim without review.
 
 ## Dispute Categories
 
