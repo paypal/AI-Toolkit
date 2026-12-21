@@ -78,7 +78,7 @@ Use any of the following cards as test cards for Fastlane in **Sandbox**:
 
 1. Complete a payment with a sandbox buyer account
 2. Log in to https://sandbox.paypal.com as the buyer → find the transaction → **Report a problem**
-3. Use `GET /v2/customer/disputes` to see open disputes via API
+3. Use `GET /v1/customer/disputes` to see open disputes via API
 
 ### Webhooks
 
