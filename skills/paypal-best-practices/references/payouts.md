@@ -26,7 +26,7 @@ Poll status with `GET /v1/payments/payouts/{payout_batch_id}` or individual item
 
 Rate limit: 400 POST requests per minute — handle HTTP 429 with backoff. Venmo payouts (`VENMO_HANDLE`) are US-only, USD-only. Per-item maximum is $20,000 USD.
 
-Always store `sender_item_id` per recipient for idempotency — reuse on retries to avoid duplicates.
+Always store `sender_batch_id` and reuse it on retries — PayPal rejects a repeated batch ID within 30 days, so the batch is paid only once. `sender_item_id` only tracks an item in your own records.
 
 ## Live Documentation
 - [Payouts overview](https://developer.paypal.com/payouts/overview.md)
